@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Century Hotel | Daru, Western Province, PNG</title>
+    <style>
+        :root {
+            --primary: #1e3a8a;
+            --primary-dark: #0f172a;
+            --accent: #d97706;
+            --light-bg: #f8fafc;
+            --text-dark: #334155;
+            --text-muted: #64748b;
+            --white: #ffffff;
+            --border: #e2e8f0;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        html { scroll-behavior: smooth; }
+        body { background-color: var(--light-bg); color: var(--text-dark); line-height: 1.6; }
+        header { background-color: var(--primary-dark); color: var(--white); padding: 1.2rem 2rem; position: sticky; top: 0; z-index: 1000; display: flex; justify-content: space-between; align-items: center; transition: padding 0.3s ease; }
+        header.scrolled { padding: 0.7rem 2rem; box-shadow: 0 4px 10px rgba(0,0,0,0.15); }
+        header h1 { font-size: 1.4rem; letter-spacing: 1px; }
+        nav a { color: var(--white); text-decoration: none; margin-left: 1.5rem; font-size: 0.95rem; }
+        nav a:hover { color: var(--accent); }
+        .hero { background: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)), url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat; color: var(--white); text-align: center; padding: 5rem 1.5rem; }
+        .hero h2 { font-size: 2.5rem; margin-bottom: 1rem; }
+        .hero p { font-size: 1.2rem; max-width: 600px; margin: 0 auto 2rem; }
+        .btn { background-color: var(--accent); color: var(--white); padding: 0.8rem 1.8rem; text-decoration: none; border-radius: 4px; font-weight: bold; display: inline-block; border: none; cursor: pointer; }
+        .btn:hover { background-color: #b45309; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 3rem 1.5rem; }
+        .section-title { text-align: center; font-size: 2rem; margin-bottom: 2rem; color: var(--primary-dark); }
+        .rooms-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .room-card { background-color: var(--white); border-radius: 8px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        .room-card img { width: 100%; height: 200px; object-fit: cover; }
+        .room-info { padding: 1.5rem; }
+        .room-info h3 { margin-bottom: 0.5rem; color: var(--primary); }
+        .calculator-card { background-color: var(--white); padding: 2rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); max-width: 700px; margin: 0 auto; }
+        .calc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+        .calc-result { margin-top: 1.5rem; padding: 1rem; background-color: #f1f5f9; border-left: 4px solid var(--accent); border-radius: 4px; font-size: 1.1rem; font-weight: bold; text-align: center; }
+        .rates-table { width: 100%; border-collapse: collapse; background-color: var(--white); box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-radius: 8px; overflow: hidden; margin-top: 1rem; }
+        .rates-table th, .rates-table td { padding: 1rem; text-align: left; border-bottom: 1px solid var(--border); }
+        .rates-table th { background-color: var(--primary); color: var(--white); }
+        .contact-wrapper { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; background-color: var(--white); padding: 2rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        .form-group { margin-bottom: 1.2rem; }
+        .form-group label { display: block; margin-bottom: 0.4rem; font-weight: 600; }
+        .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 0.75rem; border: 1px solid #cbd5e1; border-radius: 4px; }
+        .form-status { display: none; padding: 1rem; margin-top: 1rem; background-color: #dcfce7; color: #166534; border-radius: 4px; text-align: center; font-weight: 600; }
+        footer { background-color: var(--primary-dark); color: var(--text-muted); text-align: center; padding: 2rem 1.5rem; margin-top: 3rem; font-size: 0.9rem; }
+        @media (max-width: 768px) { header { flex-direction: column; gap: 1rem; } nav a { margin: 0 0.5rem; } .calc-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <header id="main-header">
+        <h1>NEW CENTURY HOTEL</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#rooms">Rooms</a>
+            <a href="#calculator">Estimator</a>
+            <a href="#rates">Rates</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <section class="hero">
+        <h2>Comfort & Convenience in Daru</h2>
+        <p>Centrally located accommodation tailored for business travellers and visitors to Western Province, PNG.</p>
+        <a href="#contact" class="btn">Book Your Stay</a>
+    </section>
+    <section id="about" class="container">
+        <h2 class="section-title">About Our Lodge</h2>
+        <p style="text-align: center; max-width: 800px; margin: 0 auto; color: var(--text-muted);">
+            Situated in Daru township, New Century Hotel offers secure, clean, and reliable accommodation. Whether visiting for business, government work, or regional exploration, enjoy a central base near the airstrip and waterfront services.
+        </p>
+    </section>
+    <section id="rooms" class="container">
+        <h2 class="section-title">Accommodations</h2>
+        <div class="rooms-grid">
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=600&q=80" alt="Standard Single Room">
+                <div class="room-info">
+                    <h3>Standard Single Room</h3>
+                    <p>Designed for individual corporate visitors. Fully air-conditioned with desk space and comfortable bedding.</p>
+                </div>
+            </div>
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=600&q=80" alt="Double Room">
+                <div class="room-info">
+                    <h3>Double / Twin Room</h3>
+                    <p>Spacious room configuration for dual occupancy. Equipped with air conditioning and en-suite facilities.</p>
+                </div>
+            </div>
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=600&q=80" alt="Corporate Package">
+                <div class="room-info">
+                    <h3>Long-Term Corporate</h3>
+                    <p>Tailored long-term options including daily meal services, laundry, and daily housekeeping.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="calculator" class="container">
+        <h2 class="section-title">Interactive Rate Estimator</h2>
+        <div class="calculator-card">
+            <div class="calc-grid">
+                <div class="form-group">
+                    <label for="calc-room">Room Category</label>
+                    <select id="calc-room">
+                        <option value="300">Standard Single (K300/night)</option>
+                        <option value="400">Double / Twin Room (K400/night)</option>
+                        <option value="250">Long-Term Corporate Rate (K250/night)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="calc-nights">Number of Nights</label>
+                    <input type="number" id="calc-nights" value="1" min="1" max="60">
+                </div>
+                <div class="form-group">
+                    <label for="calc-guests">Guests</label>
+                    <input type="number" id="calc-guests" value="1" min="1" max="4">
+                </div>
+                <div class="form-group">
+                    <label for="calc-meals">Daily Meal Plan Option</label>
+                    <select id="calc-meals">
+                        <option value="0">Room Only</option>
+                        <option value="80">Full Board Meals (+K80/day per guest)</option>
+                    </select>
+                </div>
+            </div>
+            <div class="calc-result" id="total-estimate">Estimated Total: K300.00 PGK</div>
+        </div>
+    </section>
+    <section id="rates" class="container">
+        <h2 class="section-title">Estimated Room Rates</h2>
+        <table class="rates-table">
+            <thead>
+                <tr><th>Room Type</th><th>Rate Range (PGK)</th><th>Inclusions</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Standard Single</td><td>K250 – K350 / night</td><td>Air-con, Desk, Housekeeping</td></tr>
+                <tr><td>Double / Twin Room</td><td>K350 – K450 / night</td><td>Air-con, En-suite, Twin Beds</td></tr>
+                <tr><td>Long-term Corporate</td><td>Inquire for quote</td><td>Meals, Laundry, Priority Booking</td></tr>
+            </tbody>
+        </table>
+    </section>
+    <section id="contact" class="container">
+        <h2 class="section-title">Contact & Reservations</h2>
+        <div class="contact-wrapper">
+            <div>
+                <h3 style="margin-bottom: 1rem; color: var(--primary);">Get in Touch</h3>
+                <p><strong>Address:</strong> PO Box 290, Daru Town, Western Province, Papua New Guinea</p>
+                <p style="margin-top: 0.8rem;"><strong>Phone:</strong><br> +675 7365 6592<br>+675 7114 3695<br>+675 645 9274</p>
+                <p style="margin-top: 0.8rem;"><strong>Email:</strong><br> hotelnci@gmail.com<br>newcentury@msn.com</p>
+            </div>
+            <form id="booking-form">
+                <div class="form-group"><label for="name">Full Name *</label><input type="text" id="name" required></div>
+                <div class="form-group"><label for="email">Email Address *</label><input type="email" id="email" required></div>
+                <div class="form-group"><label for="dates">Intended Travel Dates</label><input type="text" id="dates" placeholder="e.g., Oct 10 - Oct 15"></div>
+                <div class="form-group"><label for="message">Enquiry Details</label><textarea id="message" rows="4" placeholder="Tell us your room preferences..."></textarea></div>
+                <button type="submit" class="btn" style="width: 100%;">Send Reservation Enquiry</button>
+                <div id="form-status" class="form-status">Thank you! Your enquiry has been recorded. Our Daru reception team will get back to you shortly.</div>
+            </form>
+        </div>
+    </section>
+    <footer><p>&copy; New Century Hotel, Daru Town, Papua New Guinea. All rights reserved.</p></footer>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const header = document.getElementById('main-header');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) { header.classList.add('scrolled'); } else { header.classList.remove('scrolled'); }
+            });
+            const roomSelect = document.getElementById('calc-room');
+            const nightsInput = document.getElementById('calc-nights');
+            const guestsInput = document.getElementById('calc-guests');
+            const mealsSelect = document.getElementById('calc-meals');
+            const resultBox = document.getElementById('total-estimate');
+            function calculateTotal() {
+                const roomRate = parseFloat(roomSelect.value) || 0;
+                const nights = parseInt(nightsInput.value) || 1;
+                const guests = parseInt(guestsInput.value) || 1;
+                const mealRate = parseFloat(mealsSelect.value) || 0;
+                const total = (roomRate * nights) + (mealRate * guests * nights);
+                resultBox.textContent = `Estimated Total: K${total.toFixed(2)} PGK`;
+            }
+            roomSelect.addEventListener('change', calculateTotal);
+            nightsInput.addEventListener('input', calculateTotal);
+            guestsInput.addEventListener('input', calculateTotal);
+            mealsSelect.addEventListener('change', calculateTotal);
+            calculateTotal();
+            const bookingForm = document.getElementById('booking-form');
+            const formStatus = document.getElementById('form-status');
+            bookingForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                formStatus.style.display = 'block';
+                bookingForm.reset();
+                setTimeout(() => { formStatus.style.display = 'none'; }, 6000);
+            });
+        });
+    </script>
+</body>
+</html>
